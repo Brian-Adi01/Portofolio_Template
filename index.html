@@ -12,17 +12,17 @@
     <div class="logo">LOGO</div>
 
     <nav class="nav">
-        <a href="#">About Me</a>
-        <a href="#">Skill</a>
-        <a href="#">Project</a>
-        <a href="#">Blog</a>
+        <a href="#hero">About Me</a>
+        <a href="#skill">Skill</a>
+        <a href="#project">Project</a>
+        <a href="#contact">Blog</a>
     </nav>
 
     <button class="btn-download">Download CV</button>
 </header>
 
 <!-- ===== LAYER 2 : HERO ===== -->
-<section class="hero">
+<section class="hero" id="hero">
     <div class="hero-img"></div>
     <div class="hero-text">
         <h1>"Code is poetry, logic is art."</h1>
@@ -31,7 +31,7 @@
 </section>
 
 <!-- ===== LAYER 3 : PROJECT ===== -->
-<section class="project">
+<section class="project" id="project">
     <h2>My Projects</h2>
 
     <div class="slider">
@@ -48,7 +48,7 @@
 </section>
 
 <!-- ===== LAYER 4 : SKILL ===== -->
-<section class="skill">
+<section class="skill" id="skill">
     <h2>My Skills</h2>
 
     <div class="skill-container">
@@ -70,10 +70,21 @@
 </section>
 
 <!-- ===== LAYER 5 : CONTACT ===== -->
-<footer class="contact">
+<footer class="contact" id="contact">
     <h3>Contact Me</h3>
     <p>Email : example@email.com</p>
     <p>Instagram : @example</p>
+    
+    <div class="form">
+    <h4>Ask More!</h4>
+    <input type="text" id="name" placeholder="Your name">
+    <input type="email" id="email" placeholder="Your email">
+    <textarea id="message" placeholder="Your message"></textarea>
+
+    <button id="submitBtn">Submit</button>
+    
+    <p id="result"></p>
+    </div>
 </footer>
 
 <script src="script.js"></script>

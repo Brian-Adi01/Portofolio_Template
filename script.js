@@ -39,3 +39,22 @@ function showSkill(title, desc) {
     alert(title + "\n\n" + desc);
 }
 
+const submitBtn = document.getElementById("submitBtn");
+
+submitBtn.addEventListener("click", () => {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    if (name === "" || email === "" || message === "") {
+        alert("Please fill in all fields");
+        return;
+    }
+
+    const output = `
+        Thank you, ${name}!
+        We will contact you via ${email}.
+    `;
+
+    document.getElementById("result").innerText = output;
+});

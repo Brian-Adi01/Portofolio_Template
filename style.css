@@ -123,6 +123,13 @@ body {
     padding: 30px;
     text-align: center;
 }
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    text-align: center;
+    padding-left: 25%;
+}
 
 /* ===============================
    MEDIA QUERY
